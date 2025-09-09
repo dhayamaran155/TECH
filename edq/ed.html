@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEET Self-Study | Allen</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f7faff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #0071dc;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover {
+      color: #0071dc;
+    }
+
+    .login-btn {
+      margin-left: 20px;
+      padding: 8px 16px;
+      border: 2px solid #0071dc;
+      border-radius: 20px;
+      background: white;
+      color: #0071dc;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    .login-btn:hover {
+      background: #0071dc;
+      color: white;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: #eaf3ff;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #0071dc;
+    }
+
+    .hero p {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .features {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .feature span {
+      font-size: 22px;
+      margin-right: 10px;
+      color: #0071dc;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+      gap: 20px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 25px;
+      border: 2px solid #0071dc;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn.primary {
+      background: #0071dc;
+      color: white;
+    }
+
+    .btn.primary:hover {
+      background: #005bb5;
+    }
+
+    .btn.secondary {
+      background: white;
+      color: #0071dc;
+    }
+
+    .btn.secondary:hover {
+      background: #f0f0f0;
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      color: #666;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        display: none;
+        background: white;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        border: 1px solid #ddd;
+      }
+      nav ul.show {
+        display: flex;
+      }
+      nav ul li {
+        margin: 10px;
+      }
+      .menu-toggle {
+        cursor: pointer;
+        display: block;
+      }
+    }
+    @media (min-width: 769px) {
+      .menu-toggle {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">AVITECH</div>
+    <div class="menu-toggle">☰</div>
+    <nav>
+      <ul>
+        <li><a href="#">Courses</a></li>
+        <li><a href="quiz.html">Test Series</a></li>
+        <li><a href="#">Classroom</a></li>
+        <li><a href="#">Results</a></li>
+        <li><a href="#">Study Materials</a></li>
+        <li><a href="#">Scholarships</a></li>
+        <li><a href="#">E-Store</a></li>
+      </ul>
+      <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1><span>NEET</span> Self–Study Courses & Online Test Series</h1>
+    <p>Get end-to-end NEET preparation with high-quality video lectures, digital study material & extensive practice that boosts your speed and accuracy.</p>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="feature">
+      <span>🏆</span>
+      <p>Gain the extra edge with a full-year test series that includes part and full syllabus tests like the real NEET exam.</p>
+    </div>
+    <div class="feature">
+      <span>📊</span>
+      <p>Designed by top ALLEN Kota experts, based on the latest exam pattern.</p>
+    </div>
+  </section>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <button class="btn secondary">Download App</button>
+    <button class="btn primary">Talk to Us</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 ALLEN Career Institute. All Rights Reserved.
+  </footer>
+
+  <script>
+    // Toggle Menu for Mobile
+    document.querySelector(".menu-toggle").addEventListener("click", function() {
+      document.querySelector("nav ul").classList.toggle("show");
+    });
+  </script>
+
+</body>
+</html>
